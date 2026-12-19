@@ -1,0 +1,71 @@
+<html>
+<head><link rel="icon" href="./Image/sainl.jpg">
+<title>calculatrice simple</title>
+<style>
+body{
+background: url('./img/main.gif');
+}
+input{
+    text-align:center;
+    font-size:50px; /*taille du text*/
+ width:200px;
+                 height:58px;
+                 beight: 50px; border-radius:40px;
+}	
+select{
+text-align:center;
+ width:200px;
+                 height:58px;
+                 beight: 50px; 
+                 border-radius:40px;
+}
+button{
+ width:150px;
+                 height:50px;
+                 beight: 50px; border-radius:40px;
+}
+b{
+    font-size:50px;
+}
+option{
+    font-size:50px;
+}
+select{
+    font-size:50px;
+}
+
+</style>
+<script language="javascript" src="calsimples.js"></script>
+</head>
+<body>
+<center>
+<table id="bb">
+<tr>
+<td >                                                                 <input type="text" id="a" size="50">
+</td>
+<td >                                                
+<select>          
+    <option id="b0"></option>> <b> </b></option>                   
+<option  id="b1"> <b>+</b></option>
+<option  id="b2"> <b>x</b></option>
+<option  id="b3"> <b>-</b></option>
+<option  id="b4"> <b>:</b></option>
+</select> 
+</td>
+<td >                                                                 <input type="text" id="c" size="50">
+</td>
+<td ><b>=</b></td>
+<td >
+                                                                                 <input type="text" id="d" size="50" disabled>
+</td>
+</tr>
+</tr>
+<tr>
+<td colspan="5">
+<center><button onclick="javascript:cal()">Calculer</button>                   <button onclick="javascript:an()">Annuler</button> </center>
+</td>
+</tr>
+</table>
+</center>
+</body>
+</html>

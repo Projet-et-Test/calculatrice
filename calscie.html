@@ -1,0 +1,68 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>calco</title>
+    <style>
+    input{
+        width:90px;
+        height:50px;
+        border-radius:20px;
+    }
+    #a{
+        width:373px;
+        height:50px;
+         text-align:right;
+    }
+    #time{
+        width:373px;
+    }
+    </style>
+<script def language="javascript" src="calscie.js"></script>
+</head>
+<body onlaod="time()">                                <!-- value -->
+<h1>CALCULATRICE</h1>
+<form>
+<input type="button"id="a"                                       value="">
+<br>
+<input type="button"id="on"onclick="on()"                        value="on">
+<input type="button"id="off"onclick="off()"                      value="off">
+<input type="button"id="+"onclick="plus()"                       value="+">
+<input type="button"id="-"onclick="minus()"                      value="-">
+<br>
+<input type="button"onclick="remove()"                           value="7">
+<input type="button"onclick="huit()"                             value="8">
+<input type="button"onclick="neuf()"                             value="9">
+<input type="button"id="*"onclick="mul()"                        value="*">
+<br>
+<input type="button"onclick="quatre()"                           value="4">
+<input type="button"onclick="cinq()"                             value="5">
+<input type="button"onclick="six()"                              value="6">
+<input type="button"id="/"onclick="div()"                        value="/">
+<br>
+<input type="button"onclick="un()"                               value="1">
+<input type="button"onclick="deux()"                             value="2">
+<input type="button"onclick="trois()"                            value="3">
+<input type="button"id="-->"onclick="slice()"                    value="-->">
+<br>
+<input type="button"onclick="zero()"                             value="0">
+<input type="button"id="."onclick="point()"                      value=".">
+<input type="button"id="("onclick="brack1()"                     value="(">
+<input type="button"id=")"onclick="brack2()"                     value=")">
+<br>
+<input type="button"id="%"onclick="mud()"                        value="%">
+<input type="button"onclick="sin()"                              value="sin">
+<input type="button"onclick="cos()"                              value="cos">
+<input type="button"onclick="tan()"                              value="tan">
+<br>
+<input type="button"id="%"onclick="puis()"                       value="X^2">
+<input type="button"onclick="rac()"                              value="√">
+<input type="button"onclick="pi()"                               value="pi">
+<input type="button"onclick="a.value=eval(a.value);b=false;"     value="=">
+<br>
+<input type="button"id="time"                                    value="">
+</form>
+
+</body>
+</html>

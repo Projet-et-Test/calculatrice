@@ -1,0 +1,72 @@
+<html>
+<head>
+    <link rel="icon" href="./img/5028.png">
+<title>calculatrice simple</title>
+<style>
+body{
+background: url('./img/main.gif');
+}
+#a,#c,#d{
+    font-size:50px; /*taille du text*/
+    text-align:center;
+ width:200px;
+                 height:58px;
+                 beight: 50px; border-radius:40px;
+}	
+button{
+ width:150px;
+                 height:50px;
+                 beight: 50px; border-radius:40px;
+}
+b{
+    font-size:50px;
+}
+
+#b1,#b2,#b3,#b4{
+    
+ width:20px;
+                 height:40px;
+                 beight: 50px;
+}
+</style>
+<script  defer language="javascript" src="calsimple 2.0.js"></script>
+</head>
+<body>
+<center>
+<table>
+<tr>
+<td rowspan="4">                                                                 <input type="text" id="a" size="50">
+</td>
+<td>                                                                             <input type="radio" name="s" id="b1" size="50"> <b>+</b>
+</td>
+<td rowspan="4">                                                                 <input type="text" id="c" size="50">
+</td>
+<td rowspan="4" ><b>=</b></td>
+<td rowspan="4">
+                                                                                 <input type="text" id="d" size="50" disabled>
+</td>
+</tr>
+<tr>
+<td>
+                                                                                 <input type="radio" name="s" id="b2"> <b>-</b>
+</td>
+</tr>
+<tr>
+<td>
+                                                                                 <input type="radio" name="s" id="b3"> <b>x</b>
+</td>
+</tr>
+<tr>
+<td>
+                                                                                 <input type="radio" name="s" id="b4"> <b>/</b>
+</td>
+</tr>
+<tr>
+<td colspan="5">
+<center><button onclick="javascript:cal()">Calculer</button>                   <button onclick="javascript:an()">Annuler</button> </center>
+</td>
+</tr>
+</table>
+</center>
+</body>
+</html>
