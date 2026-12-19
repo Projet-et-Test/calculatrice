@@ -1,0 +1,88 @@
+<html>
+     <head> 
+         <title>Calco</title>
+          <meta charset="utf-8"> 
+          <style>
+               input{
+                width:90px;
+                 beight: 50px; 
+                 border-radius:20px;
+                 }
+               button{
+                width:90px;
+                 beight: 50px; 
+                 border-radius:20px;
+                 }
+     #Answer{
+      width:373px; 
+      height:50px; 
+      text-align:right;
+      } 
+      #Time{ 
+      width:373px; 
+      } 
+      </style>
+       </head> 
+       <body onload="time ()">
+           <h1>CALCULATRICE</h1> 
+           <form>
+<imp type="button" id="Answer" value="">
+    </br> 
+    <input type="button" id="On"onclick="on" value="On"> 
+    <input type="button" id="Off"onclick="off" value="Off"> 
+    <input type="button" id="+" value="+" onclick=plus()> 
+    <input type="button" id="-" value="-" onclick='minus()'> 
+</br> 
+<input type="button" value="8" onclick="Huit()">
+<input type="button" value="7" onclick="remove()"> 
+
+<input type="button" value="9" onclick="Neuf()">
+ <input type="button" id="*" value="*" onclick='mul()'>
+ </br> 
+ <input type="button" value="4" onclick='quatre()'> 
+ <input type="button" value="5" onclick='cinq()'> 
+ <input type="button" value="6" onclick='Six()'>
+  <input type="button" id="/" value="/" onclick='div()'>
+  </br> 
+  <input type="button" value="1"onclick='un()'> 
+  <input type="button" value="2" onclick="deux()"> 
+  <input type="button" value="3"onclick='trois()'>
+   <input type="button" id="->" value="->" onclick="slice()">
+  </br> 
+  <input type="button" id="0" value="0" onclick='zero()'> 
+  <input type="button" id="." value="." onclick='point()'> 
+  <input type="button" id="(" value="(" onclick="brack1() "> 
+  <input type="button" id=")" value=")" onclick='brack2()'>
+  </br> 
+  <input type="button" id="%" value="%" onclick='mud()'>
+   <input type="button" onclick="coss()" value="cos"> 
+   <input type ="button" onclick="sinn()" value="sin"> 
+   <input type="button" onclick="tann()" value="tan">
+   </br> 
+   <button onclick="puis()"><sub>X</sub> 2</button>
+   <input type="button" onclick="rac()" value="√"> 
+   <input type="button" onclick="pin()" value="π"> 
+   <input type="button" value="-" 
+   onclick="Answer.value= eval(Answer.value); b=false;">
+   </br> 
+   <input type="button" id="Time" value="cal"> 
+   </form>
+   <script> 
+       var b=false; 
+       function on(){ 
+       document.getElementById("Answer").value="0"; 
+       b=true; 
+       } 
+       function off(){ 
+       document.getElementById("Answer").value=""; 
+   b=false;
+   }
+   function slice(){
+     var answer = document.getElementById("Answer"); 
+     answer.value-answer.value.slice(0,length-1); 
+    } function remove(){
+         var seven=document.getElementById("7"); 
+         if((Answer.value="0")&&(b-true)){ 
+            Answer.value="" 
+        }
+    }
